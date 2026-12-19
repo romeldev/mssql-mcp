@@ -1,0 +1,7 @@
+bin/
+*.exe
+*.test
+*.out
+coverage.*
+.DS_Store
+config.json

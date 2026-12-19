@@ -1,0 +1,25 @@
+{
+  "connections": [
+    {
+      "id": "primary",
+      "description": "Primary SQL Server database",
+      "host": "${MSSQL_HOST}",
+      "port": 1433,
+      "database": "${MSSQL_DATABASE}",
+      "user": "${MSSQL_USER}",
+      "password": "${MSSQL_PASSWORD}",
+      "encrypt": true,
+      "trust_server_certificate": false,
+      "connection_timeout_seconds": 15
+    }
+  ],
+  "limits": {
+    "max_rows": 500,
+    "query_timeout_seconds": 15,
+    "max_result_bytes": 65536
+  },
+  "write": {
+    "enabled": false,
+    "connections": []
+  }
+}
